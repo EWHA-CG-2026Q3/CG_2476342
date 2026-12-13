@@ -1,0 +1,18 @@
+AquariumWalk – Main Tank / Reef Rocks
+External 3D assets for scenery. Models and textures by the artists below.
+
+Beach Rock: Photogrammetry Game Asset
+Artist: Polly Creative (https://sketchfab.com/pollycreative)
+Original: https://sketchfab.com/3d-models/beach-rock-photogrammetry-game-asset-017f007befc1465daab0d357011c1b18
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Copy: Allen Institute for AI, Objaverse 1.0, object 017f007befc1465daab0d357011c1b18
+https://huggingface.co/datasets/allenai/objaverse
+Changes: single LOD0 glTF mesh converted to OBJ, pivot at base centre, glTF V coordinates converted to OBJ convention. Base colour and normal maps extracted from the GLB at 1024 px. Instances scaled, rotated and shaded with a custom URP Lit material in Unity.
+
+Boulder 01
+Artist: Rico Cilliers / Poly Haven
+Original: https://polyhaven.com/a/boulder_01
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: glTF mesh converted to OBJ, pivot at base centre, glTF V coordinates converted to OBJ convention. Original 2048 px diffuse, GL normal and AO maps. Instances scaled, rotated and shaded with a custom URP Lit material in Unity.

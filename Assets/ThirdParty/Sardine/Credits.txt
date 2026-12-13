@@ -1,0 +1,13 @@
+AquariumWalk / Silver Sardines
+Japanese sardine (Sardinops melanostictus)
+Original 3D model and surface textures by ffish.asia / floraZia.com.
+https://sketchfab.com/3d-models/cc0-sardine-sardinops-melanostictus-c62e1491ce5144358bacb09b9b539177
+License on the source page is CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source file via Allen Institute for AI, Objaverse 1.0, c62e1491ce5144358bacb09b9b539177.
+https://huggingface.co/datasets/allenai/objaverse
+
+Adaptation for the main aquarium tank
+Removed reference cube, merged submeshes, simplified to 1,428 triangles, aligned
+the body with the swim direction and reprojected one flank to a shared 1024 x 512
+map. Swimming, body deformation, schooling and silver highlights added in Unity.
